@@ -1,9 +1,10 @@
 # 建筑与美术资产许可
 
-Copyright (C) 2026 燕理MC玩家创作协会（YITMC）
+Copyright (C) 2026 燕理MC玩家创作协会（YITMC）、燕京理工学院全媒体中心
 
 本仓库中的以下原创内容，采用 **Creative Commons
-Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）** 许可：
+Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）** 许可。
+本许可由燕理MC玩家创作协会与燕京理工学院全媒体中心共同授予。
 
 - 世界存档与建筑作品
 - `.litematic` / `.schem` 投影与结构文件
@@ -13,11 +14,12 @@ Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）** �
 ## 你可以
 
 - **共享**——以任何媒介或格式复制、发行本作品；
-- **演绎**——修改、转换、基于本作品进行创作。
+- **演绎**——修改、转换、基于本作品进行创作；
+- **二次创作**——建筑复刻、渲染图、视频、同人作品等非商业创作均被欢迎。
 
 ## 你必须遵守
 
-- **署名**——注明来源「燕理复原工程 / 燕理MC玩家创作协会（YITMC）」，
+- **署名**——注明来源「燕理复原工程 / 燕理MC玩家创作协会 × 燕京理工学院全媒体中心」，
   并附上本许可的链接；
 - **非商业**——不得将本作品用于商业目的；
 - **相同方式共享**——若你修改、转换或以本作品为基础创作，须以相同许可分发；
@@ -38,6 +40,6 @@ Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0）** �
 
 ## 商业授权
 
-校园文创、商业服务器、收费展出、影视与广告取景等商业用途，需另行取得书面许可。
+校园文创、商业服务器、收费展出、影视与广告取景等商业用途，需另行取得社团与全媒体中心的书面许可。
 
 联系方式：通过本仓库 Issues 或社团公开渠道联系。
