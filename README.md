@@ -281,14 +281,6 @@ YIT-restoration/
 
 > 说明：社团可为成员在 B 站 / YouTube 等平台发布的**带创作激励的游玩、建造视频**另行出具内容创作许可，不以商业授权论处。
 
-<details>
-<summary><b>为什么不是 BSD？</b></summary>
-
-BSD 2-Clause / 3-Clause 是**宽松许可证**，明确允许商业使用；一旦加上「禁止商用」，它就不再是 BSD，也不符合 OSI 对开源许可证的定义（OSI 不允许限制使用领域）。因此本项目改用专门为「源码公开 + 禁止商用」设计的 **PolyForm Noncommercial 1.0.0**，建筑与美术资产使用 **CC BY-NC-SA 4.0**。
-
-如果你确实需要 BSD 那样的极简条款、并且接受商业使用，可以把 `LICENSE` 换成 BSD-3-Clause，但请明确：**那时任何人都可以商业使用本项目**。
-
-</details>
 
 ---
 
