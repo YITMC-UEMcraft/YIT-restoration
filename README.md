@@ -43,7 +43,7 @@
 | 游戏版本 | Minecraft **1.20.1** |
 | 模组加载器 | Fabric Loader **0.16.14** |
 | 整合包 | **25** 个模组，Modrinth 直链 + SHA-512 校验 |
-| 世界存档 | 发布版 **447 MB**（已剔除 LOD 缓存与玩家数据） |
+| 世界存档 | 发布版 **441 MB**（2026-12-10 更新，已剔除 LOD 缓存与玩家数据） |
 | 最新版本 | [v1.0.0](https://github.com/YITMC-UEMcraft/YIT-restoration/releases/tag/v1.0.0) |
 | 许可证 | 代码 PolyForm NC 1.0.0 · 资产 CC BY-NC-SA 4.0 |
 
@@ -197,9 +197,9 @@ YIT-restoration/
 
 | 项目 | 说明 |
 | --- | --- |
-| 主存档 | `燕京理工学院复原工程-2026-11-06` |
-| 完整体积 | 约 **3.3 GB**，其中 **2.5 GB** 为 `data/DistantHorizons.sqlite` |
-| 发布体积 | 剔除 LOD 缓存后约 **814 MB**，压缩后约 **447 MB** |
+| 主存档 | `燕京理工学院复原工程-2026-12-10` |
+| 完整体积 | 服务器世界约 **5.2 GB**，其中约 **4.4 GB** 为 `data/DistantHorizons.sqlite` |
+| 发布体积 | 剔除 LOD 缓存与玩家数据后约 **807 MB**，压缩后约 **441 MB**（`YIT-restoration-world-2026-12-10.zip`） |
 | 分发方式 | [GitHub Releases](https://github.com/YITMC-UEMcraft/YIT-restoration/releases/latest)（单个文件 < 2 GB）；超出时使用分卷或网盘镜像 |
 
 存档中的 LOD 缓存删除后，客户端首次进入会重新生成，不影响建筑本身。发布前还会清除玩家数据、统计与聊天记录。
